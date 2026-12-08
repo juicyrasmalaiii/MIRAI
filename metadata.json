@@ -1,0 +1,6 @@
+{
+  "name": "SaaS ForecastAI",
+  "description": "Intelligent SaaS revenue forecasting, customer usage prediction, and behavioral segmentation platform powered by scikit-learn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
